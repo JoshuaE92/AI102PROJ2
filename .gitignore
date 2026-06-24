@@ -1,0 +1,13 @@
+# Trained model weights — too big for git (regenerate from the notebook)
+takemeter-model/
+model/
+
+# Never commit secrets
+.env
+*.key
+
+# Python / OS junk
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
