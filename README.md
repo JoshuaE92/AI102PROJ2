@@ -323,6 +323,6 @@ streamlit run app.py
 
 ## Demo video
 
-📹 *[add link here]* — 3–5 min: a few comments classified live with label + confidence, one correct
+📹 [Watch the demo](https://drive.google.com/file/d/10yZEIuJrO026b0nqQxJw95mjO86b9Raj/view?usp=sharing) — 3–5 min: a few comments classified live with label + confidence, one correct
 prediction explained, the Trae decorative-stat miss explained, and a walk through this evaluation
 report.
