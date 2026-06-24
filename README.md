@@ -186,7 +186,7 @@ example 3's mirror image to break the "structural-sounding claim = analysis" ass
 | Comment | Predicted | Confidence |
 |---|---|---|
 | "Gobert deserves DPOY — the Wolves allow the fewest rim attempts in the league and their defense drops 10 pts/100 when he sits" | analysis | 86% |
-| "Jokic reads the second defender perfectly on every dribble handoff, that's why their assist rate is so high" | analysis | 73% |
+| "Jokic reads the second defender perfectly on every dribble handoff, that's why their assist rate is so high" | analysis | 79% |
 | "LETS GOOOO that dagger three just sent me I'm screaming" | reaction | 83% |
 | "Tatum is wildly overrated and people will realize it eventually" | hot_take | 51% |
 | "Trae averages 10 assists but half of them are empty stats on a team going nowhere" | analysis ❌ *(should be hot_take)* | 44% |
@@ -299,7 +299,10 @@ pip install -r requirements.txt
 python predict.py "Jokic is the most skilled big to ever play, it's not close"
 python predict.py            # interactive loop
 
-# Option B — web UI
+# Option B — narrated demo (fixed set of comments, Enter to advance; --auto to roll on its own)
+python demo.py
+
+# Option C — web UI
 streamlit run app.py
 ```
 
@@ -315,7 +318,7 @@ streamlit run app.py
 | `copy_of_ai201_project3_takemeter_starter_clean.py` | The Colab notebook (label map + Groq prompt + hyperparameters filled in) |
 | `evaluation_results.json` | Metrics for both models (committed from the run) |
 | `confusion_matrix.png` | Fine-tuned confusion matrix image |
-| `predict.py` / `app.py` | CLI and Streamlit interfaces (stretch) |
+| `predict.py` / `app.py` / `demo.py` | CLI, Streamlit UI, and narrated demo runner (stretch) |
 | `requirements.txt` | Deps for the local interface |
 
 ## Demo video
