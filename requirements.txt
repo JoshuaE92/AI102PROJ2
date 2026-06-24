@@ -1,0 +1,5 @@
+# For the local interface (predict.py / app.py). The Colab notebook installs
+# its own deps and the fine-tuning libraries come pre-installed on Colab.
+torch>=2.0
+transformers>=4.40
+streamlit>=1.30
